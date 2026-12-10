@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="PoseCam: viewfinder and aperture">
+<title>PoseCam: viewfinder and aperture</title>
+<defs>
+<linearGradient id="g-posecam" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0" stop-color="#f5949d"/>
+<stop offset="1" stop-color="#97565c"/>
+</linearGradient>
+</defs>
+<rect x="1" y="1" width="126" height="126" rx="30" fill="url(#g-posecam)"/>
+<rect x="1.5" y="1.5" width="125" height="125" rx="29.5" fill="none" stroke="#fff" stroke-opacity="0.18"/>
+<g transform="translate(32 32)" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 V6 H18"/><path d="M46 6 H58 V18"/><path d="M58 46 V58 H46"/><path d="M18 58 H6 V46"/><circle cx="32" cy="32" r="14"/><path d="M46.0 32.0 L35.0 37.2"/><path d="M39.0 44.1 L29.0 37.2"/><path d="M25.0 44.1 L26.0 32.0"/><path d="M18.0 32.0 L29.0 26.8"/><path d="M25.0 19.9 L35.0 26.8"/><path d="M39.0 19.9 L38.0 32.0"/></g>
+</svg>
