@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Dương Minh Hoàng. Mobile & Full-stack Developer. FPT University, Hà Nội. Open to internship opportunities.">
+  <img src="assets/banner-light.svg" width="100%" alt="Dương Minh Hoàng. AI Builder and Mobile & Full-stack Developer. FPT University, Software Engineering, 2027. Open to AI Builder roles and internships.">
 </picture>
 
 <p>
@@ -17,10 +17,104 @@
 
 ## About
 
-I'm a student at FPT University in Hà Nội. I build Android and iOS apps from one Kotlin Multiplatform codebase, web apps with Next.js and TypeScript, and Java backends with payments and role-based access. I care about clear layers, tests from day one, and fixing problems at the root.
+I'm a final-year Software Engineering student at FPT University in Hà Nội, graduating in September 2027. I build Android and iOS apps from one Kotlin Multiplatform codebase, web apps with Next.js and TypeScript, and Java backends with payments and role-based access, and I do much of it with AI coding agents. I care about clear layers, tests from day one and fixing problems at the root.
 
-- **Now:** two Kotlin Multiplatform apps for Android and iOS, a game encyclopedia and a pose-guided camera.
-- **Looking for:** an internship in mobile (Android, Kotlin Multiplatform) or full-stack development.
+- **Now:** two Kotlin Multiplatform apps for Android and iOS, a game encyclopedia and a pose-guided camera, plus a portfolio site that presents them.
+- **Experience:** 21 Sep to 11 Dec 2026, internship at H2Q Solution. I worked on the API and UI and built the project skeleton.
+- **Looking for:** an AI Builder role, or an internship in mobile (Android, Kotlin Multiplatform), product or full-stack development.
+
+## AI Builder
+
+I build real products with AI coding agents and keep every step checkable.
+
+- **Agentic coding.** Claude Code writes and edits the code. Codex reviews plans and diffs read-only, and Claude applies every change, so the reviewer never touches the files.
+- **Spec, plan, tests first, review.** A non-trivial change starts as a written spec and plan, the failing test comes before the code, and a review round with evidence (code read, commands run) closes it. LandingPageApp keeps these specs, plans and review logs in its repository (private; I'm happy to walk through them).
+- **AI image and video pipelines.** In LandingPageApp, scroll-scene images are generated through Codex image generation from scene prompts stored with each app's content, and promo reels are recorded with Playwright and ffmpeg. App screenshots are real captures only; AI never draws app UI.
+- **Privacy-first analytics.** A small Cloudflare Worker with D1 counts page views with no cookies, no IP address and no raw user agent, and it respects Do Not Track and Global Privacy Control.
+- **Product side.** My strongest area is the product owner work: researching an app, questioning the idea, writing the tests that prove it and shaping the UI.
+
+**[Portfolio](https://landingpageapp-preview.duonghoang16102005.workers.dev)**: the five apps and the projects below, in Vietnamese and English.
+
+### Featured apps
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/icons/yokai.svg" width="64" height="64" alt="Yokai Cards: Dex + Arena icon"><br>
+      <b>Yokai Cards: Dex + Arena</b><br>
+      <sub>Look up Yokai, clash head-to-head and build 6-Yokai teams.</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/icons/posecam.svg" width="64" height="64" alt="PoseCam icon"><br>
+      <b>PoseCam</b><br>
+      <sub>Pose guide camera, photobooth strips and film looks.</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/icons/momcare.svg" width="64" height="64" alt="MomCare icon"><br>
+      <b>MomCare</b><br>
+      <sub>A bilingual pregnancy diary for every week.</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/icons/veraread.svg" width="64" height="64" alt="VeraRead icon"><br>
+      <b>VeraRead</b><br>
+      <sub>Read EPUB, listen aloud and send to your e-reader.</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/icons/inlove.svg" width="64" height="64" alt="InLove: Couple Days icon"><br>
+      <b>InLove: Couple Days</b><br>
+      <sub>Count every day together, ready for every milestone.</sub>
+    </td>
+  </tr>
+</table>
+
+### More projects
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/thingsboard-mobile.svg" width="64" height="64" alt="ThingsBoard mobile icon"><br>
+      <b>ThingsBoard mobile</b><br>
+      <sub>Flutter app for ThingsBoard PE 4.4.x: devices, alarms and real-time telemetry. Built during the H2Q Solution internship; private.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/bocbang-backend.svg" width="64" height="64" alt="BocBang backend icon"><br>
+      <a href="https://github.com/DuongMinhHoangHE191087/BocBang_Backend"><b>BocBang backend</b></a><br>
+      <sub>Spring Boot speech-to-text service for an ARM board: WebSocket, REST and background jobs.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/android-datalogger.svg" width="64" height="64" alt="Android DataLogger icon"><br>
+      <b>Android DataLogger</b><br>
+      <sub>Audit of a legacy sensor logger: 56 bugs logged, fixed in 10 batches with regression tests; private.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/hoi-net.svg" width="64" height="64" alt="Hồi Nét icon"><br>
+      <a href="https://github.com/DuongMinhHoangHE191087/hoi_net"><b>Hồi Nét</b></a><br>
+      <sub>Web app that restores and colorizes old photos with Gemini.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/ai-box-notes.svg" width="64" height="64" alt="AI box meeting notes icon"><br>
+      <b>AI box meeting notes</b><br>
+      <sub>Offline meeting notes on a MediaTek Genio 720 AI box: recording, speech-to-text and LLM summaries. Team project from the H2Q Solution internship: I built the Android app layer, a teammate owned the native NPU engine; private.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/ban-hoa-qua-online.svg" width="64" height="64" alt="MetaFruit icon"><br>
+      <a href="https://github.com/DuongMinhHoangHE191087/Ban_Hoa_Qua_Online"><b>MetaFruit</b></a><br>
+      <sub>Multi-vendor fruit marketplace with five roles and an idempotent VietQR payment webhook.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/selling-ticket.svg" width="64" height="64" alt="Ticketbox icon"><br>
+      <a href="https://github.com/dghoang/PRJ301_GROUP7_SELLING_TICKET"><b>Ticketbox</b></a><br>
+      <sub>Event ticketing with HMAC-signed QR tickets, SePay payments and support chat.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/landingpageapp.svg" width="64" height="64" alt="LandingPageApp icon"><br>
+      <b>LandingPageApp</b><br>
+      <sub>The framework behind the portfolio: static Next.js, Cloudflare Worker, bilingual pages; private.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Tech stack
 

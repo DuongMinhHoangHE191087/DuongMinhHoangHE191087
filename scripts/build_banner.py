@@ -27,10 +27,10 @@ FONTS = {
 
 TEXT = {
     "name": "Dương Minh Hoàng",
-    "role": "Mobile & Full-stack Developer",
-    "stack": "Kotlin Multiplatform  /  Next.js  /  Java",
-    "meta": "FPT University, Hà Nội",
-    "status": "Open to internship opportunities",
+    "role": "AI Builder  +  Mobile & Full-stack",
+    "stack": "Claude Code  /  Kotlin Multiplatform  /  Next.js  /  Java",
+    "meta": "FPT University, Software Engineering, 2027",
+    "status": "Open to AI Builder roles and internships",
 }
 
 THEMES = {

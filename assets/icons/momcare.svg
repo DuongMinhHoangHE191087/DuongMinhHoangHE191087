@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="MomCare: crescent cradle and lotus heart">
+<title>MomCare: crescent cradle and lotus heart</title>
+<defs>
+<linearGradient id="g-momcare" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0" stop-color="#ab417e"/>
+<stop offset="1" stop-color="#7d2457"/>
+</linearGradient>
+</defs>
+<rect x="1" y="1" width="126" height="126" rx="30" fill="url(#g-momcare)"/>
+<rect x="1.5" y="1.5" width="125" height="125" rx="29.5" fill="none" stroke="#fff" stroke-opacity="0.18"/>
+<g transform="translate(32 32)" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 38 C12 58 52 58 56 38"/><path d="M32 36 C22 36 14 30 11 20 C21 19 28 25 32 36 Z" fill="#fff" fill-opacity="0.55" stroke="none"/><path d="M32 36 C42 36 50 30 53 20 C43 19 36 25 32 36 Z" fill="#fff" fill-opacity="0.55" stroke="none"/><path transform="translate(32 25) scale(1.15)" d="M0 8 C-14 -2 -10 -14 0 -7 C10 -14 14 -2 0 8 Z" fill="#fff" /></g>
+</svg>

@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Dương Minh Hoàng. Mobile & Full-stack Developer. FPT University, Hà Nội. Đang tìm cơ hội thực tập.">
+  <img src="assets/banner-light.svg" width="100%" alt="Dương Minh Hoàng. AI Builder và Mobile & Full-stack Developer. Đại học FPT, Kỹ thuật phần mềm, 2027. Đang tìm vị trí AI Builder hoặc thực tập.">
 </picture>
 
 <p>
@@ -17,10 +17,104 @@
 
 ## Giới thiệu
 
-Mình là sinh viên Đại học FPT Hà Nội. Mình làm app Android và iOS từ một codebase Kotlin Multiplatform, web app bằng Next.js và TypeScript, và backend Java có thanh toán và phân quyền theo vai trò. Mình coi trọng phân lớp rõ ràng, viết test từ ngày đầu và sửa lỗi tận gốc.
+Mình là sinh viên năm cuối ngành Kỹ thuật phần mềm tại Đại học FPT Hà Nội, dự kiến tốt nghiệp tháng 9/2027. Mình làm app Android và iOS từ một codebase Kotlin Multiplatform, web app bằng Next.js và TypeScript, và backend Java có thanh toán và phân quyền theo vai trò, và làm phần lớn việc đó cùng các agent lập trình AI. Mình coi trọng phân lớp rõ ràng, viết test từ ngày đầu và sửa lỗi tận gốc.
 
-- **Đang làm:** hai app Kotlin Multiplatform cho Android và iOS, một app tra cứu game và một app camera chụp theo dáng mẫu.
-- **Đang tìm:** vị trí thực tập mobile (Android, Kotlin Multiplatform) hoặc full-stack.
+- **Đang làm:** hai app Kotlin Multiplatform cho Android và iOS, một app tra cứu game và một app camera chụp theo dáng mẫu, cùng một trang portfolio giới thiệu chúng.
+- **Kinh nghiệm:** 21/09/2026 đến 11/12/2026, thực tập tại H2Q Solution. Mình làm phần API và giao diện và dựng khung dự án.
+- **Đang tìm:** vị trí AI Builder, hoặc thực tập mobile (Android, Kotlin Multiplatform), sản phẩm hoặc full-stack.
+
+## AI Builder
+
+Mình làm sản phẩm thật cùng các agent lập trình AI và giữ cho mỗi bước đều kiểm chứng được.
+
+- **Lập trình với agent.** Claude Code viết và sửa mã. Codex chỉ đọc để rà soát kế hoạch và diff, còn Claude là bên áp dụng mọi thay đổi, nên người rà soát không chạm vào tệp.
+- **Spec, kế hoạch, test trước, rà soát.** Một thay đổi không nhỏ bắt đầu bằng spec và kế hoạch viết ra, test lỗi viết trước mã, và kết thúc bằng một vòng rà soát có bằng chứng (mã đã đọc, lệnh đã chạy). LandingPageApp giữ các spec, kế hoạch và nhật ký rà soát này trong repo (riêng tư; mình sẵn sàng trình bày khi phỏng vấn).
+- **Quy trình ảnh và video AI.** Trong LandingPageApp, ảnh cảnh cuộn được tạo qua Codex image generation từ prompt cảnh lưu cùng nội dung từng app, còn video giới thiệu được quay bằng Playwright và ffmpeg. Ảnh chụp màn hình app chỉ là ảnh chụp thật; AI không vẽ giao diện app.
+- **Analytics ưu tiên riêng tư.** Một Cloudflare Worker nhỏ với D1 đếm lượt xem trang không dùng cookie, không lưu IP hay user agent thô, và tôn trọng Do Not Track và Global Privacy Control.
+- **Phía sản phẩm.** Thế mạnh nhất của mình là phần Product Owner: nghiên cứu một ứng dụng, phản biện ý tưởng, viết test chứng minh nó chạy và dựng giao diện.
+
+**[Portfolio](https://landingpageapp-preview.duonghoang16102005.workers.dev)**: năm ứng dụng và các dự án bên dưới, bằng tiếng Việt và tiếng Anh.
+
+### Ứng dụng nổi bật
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/icons/yokai.svg" width="64" height="64" alt="Yokai Cards: Dex + Arena icon"><br>
+      <b>Yokai Cards: Dex + Arena</b><br>
+      <sub>Tra cứu Yokai, so găng và ghép đội hình 6.</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/icons/posecam.svg" width="64" height="64" alt="PoseCam icon"><br>
+      <b>PoseCam</b><br>
+      <sub>Chụp theo khung dáng mờ, ghép photobooth, màu film.</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/icons/momcare.svg" width="64" height="64" alt="MomCare icon"><br>
+      <b>MomCare</b><br>
+      <sub>Nhật ký thai kỳ song ngữ, gọn nhẹ theo từng tuần.</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/icons/veraread.svg" width="64" height="64" alt="VeraRead icon"><br>
+      <b>VeraRead</b><br>
+      <sub>Đọc EPUB, nghe sách và gửi sang máy đọc của bạn.</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/icons/inlove.svg" width="64" height="64" alt="InLove: Couple Days icon"><br>
+      <b>InLove: Couple Days</b><br>
+      <sub>Đếm từng ngày bên nhau, không lỡ dịp quan trọng.</sub>
+    </td>
+  </tr>
+</table>
+
+### Dự án khác
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/thingsboard-mobile.svg" width="64" height="64" alt="ThingsBoard mobile icon"><br>
+      <b>ThingsBoard mobile</b><br>
+      <sub>App Flutter cho ThingsBoard PE 4.4.x: thiết bị, cảnh báo và telemetry thời gian thực. Làm trong đợt thực tập tại H2Q Solution; riêng tư.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/bocbang-backend.svg" width="64" height="64" alt="BocBang backend icon"><br>
+      <a href="https://github.com/DuongMinhHoangHE191087/BocBang_Backend"><b>BocBang backend</b></a><br>
+      <sub>Dịch vụ Spring Boot chuyển giọng nói thành văn bản cho board ARM: WebSocket, REST và job nền.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/android-datalogger.svg" width="64" height="64" alt="Android DataLogger icon"><br>
+      <b>Android DataLogger</b><br>
+      <sub>Rà soát app ghi cảm biến kế thừa: ghi nhận 56 lỗi, sửa trong 10 đợt kèm test hồi quy; riêng tư.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/hoi-net.svg" width="64" height="64" alt="Hồi Nét icon"><br>
+      <a href="https://github.com/DuongMinhHoangHE191087/hoi_net"><b>Hồi Nét</b></a><br>
+      <sub>Web app khôi phục và tô màu ảnh cũ bằng Gemini.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/ai-box-notes.svg" width="64" height="64" alt="AI box meeting notes icon"><br>
+      <b>AI box meeting notes</b><br>
+      <sub>Ghi chú họp offline trên AI box MediaTek Genio 720: ghi âm, chuyển giọng nói và tóm tắt bằng LLM. Dự án nhóm trong đợt thực tập tại H2Q Solution: mình làm tầng app Android, đồng nghiệp phụ trách engine NPU native; riêng tư.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/ban-hoa-qua-online.svg" width="64" height="64" alt="MetaFruit icon"><br>
+      <a href="https://github.com/DuongMinhHoangHE191087/Ban_Hoa_Qua_Online"><b>MetaFruit</b></a><br>
+      <sub>Sàn hoa quả đa cửa hàng với năm vai trò và webhook thanh toán VietQR idempotent.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/selling-ticket.svg" width="64" height="64" alt="Ticketbox icon"><br>
+      <a href="https://github.com/dghoang/PRJ301_GROUP7_SELLING_TICKET"><b>Ticketbox</b></a><br>
+      <sub>Bán vé sự kiện với vé QR ký HMAC, thanh toán SePay và chat hỗ trợ.</sub>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <img src="assets/icons/landingpageapp.svg" width="64" height="64" alt="LandingPageApp icon"><br>
+      <b>LandingPageApp</b><br>
+      <sub>Framework dựng portfolio này: Next.js tĩnh, Cloudflare Worker, trang song ngữ; riêng tư.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Công nghệ
 
@@ -100,7 +194,7 @@ Phần lớn dự án của mình nằm ở repo riêng tư, nên phần này m�
 
 - **Cô lập tenant trong Postgres.** Row-level security theo từng tổ chức, kiểm tra quyền trong function của database, và trigger giữ các bất biến như sĩ số lớp và người quản lý lớp. Test RLS và RPC chạy trên Supabase cục bộ thật trong CI.
 - **Gia cố web.** Token CSRF, hCaptcha, giới hạn tần suất bằng Redis có dự phòng trong bộ nhớ, security header, cookie phiên httpOnly, băm mật khẩu BCrypt và chuỗi filter kiểm tra vai trò.
-- **Sửa đồng thời an toàn.** Optimistic locking trả HTTP 409 và hiện hộp thoại xung đột khi hai admin cùng sửa một bản ghi.
+- **Chỉnh sửa đồng thời an toàn.** Optimistic locking trả HTTP 409 và hiện hộp thoại xung đột khi hai admin cùng sửa một bản ghi.
 - **Riêng tư khi dùng LLM.** Dữ liệu nhạy cảm được che trước khi đưa vào prompt Gemini.
 
 ### Offline-first và độ tin cậy

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="VeraRead: open book and sound wave">
+<title>VeraRead: open book and sound wave</title>
+<defs>
+<linearGradient id="g-veraread" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0" stop-color="#21aceb"/>
+<stop offset="1" stop-color="#096690"/>
+</linearGradient>
+</defs>
+<rect x="1" y="1" width="126" height="126" rx="30" fill="url(#g-veraread)"/>
+<rect x="1.5" y="1.5" width="125" height="125" rx="29.5" fill="none" stroke="#fff" stroke-opacity="0.18"/>
+<g transform="translate(32 32)" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10 V16"/><path d="M24 4 V22"/><path d="M32 8 V18"/><path d="M40 4 V22"/><path d="M48 10 V16"/><path d="M32 30 C24 26 14 26 6 29 V55 C14 52 24 52 32 56 Z"/><path d="M32 30 C40 26 50 26 58 29 V55 C50 52 40 52 32 56"/></g>
+</svg>
