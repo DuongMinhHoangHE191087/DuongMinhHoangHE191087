@@ -33,7 +33,7 @@ I build real products with AI coding agents and keep every step checkable.
 - **Privacy-first analytics.** A small Cloudflare Worker with D1 counts page views with no cookies, no IP address and no raw user agent, and it respects Do Not Track and Global Privacy Control.
 - **Product side.** My strongest area is the product owner work: researching an app, questioning the idea, writing the tests that prove it and shaping the UI.
 
-**[Portfolio](PREVIEW_URL_PENDING)**: the five apps and the projects below, in Vietnamese and English.
+**[Portfolio](https://landingpageapp-preview.duonghoang16102005.workers.dev)**: the five apps and the projects below, in Vietnamese and English.
 
 ### Featured apps
 

@@ -33,7 +33,7 @@ Mình làm sản phẩm thật cùng các agent lập trình AI và giữ cho m�
 - **Analytics ưu tiên riêng tư.** Một Cloudflare Worker nhỏ với D1 đếm lượt xem trang không dùng cookie, không lưu IP hay user agent thô, và tôn trọng Do Not Track và Global Privacy Control.
 - **Phía sản phẩm.** Thế mạnh nhất của mình là phần Product Owner: nghiên cứu một ứng dụng, phản biện ý tưởng, viết test chứng minh nó chạy và dựng giao diện.
 
-**[Portfolio](PREVIEW_URL_PENDING)**: năm ứng dụng và các dự án bên dưới, bằng tiếng Việt và tiếng Anh.
+**[Portfolio](https://landingpageapp-preview.duonghoang16102005.workers.dev)**: năm ứng dụng và các dự án bên dưới, bằng tiếng Việt và tiếng Anh.
 
 ### Ứng dụng nổi bật
 
