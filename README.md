@@ -96,7 +96,7 @@ I build real products with AI coding agents and keep every step checkable.
     <td align="center" valign="top" width="25%">
       <img src="assets/icons/ai-box-notes.svg" width="64" height="64" alt="AI box meeting notes icon"><br>
       <b>AI box meeting notes</b><br>
-      <sub>Offline meeting notes on a MediaTek Genio 720 AI box: recording, speech-to-text and LLM summaries; private.</sub>
+      <sub>Offline meeting notes on a MediaTek Genio 720 AI box: recording, speech-to-text and LLM summaries. Built during the H2Q Solution internship; private.</sub>
     </td>
     <td align="center" valign="top" width="25%">
       <img src="assets/icons/ban-hoa-qua-online.svg" width="64" height="64" alt="MetaFruit icon"><br>

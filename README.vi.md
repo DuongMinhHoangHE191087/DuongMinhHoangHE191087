@@ -96,7 +96,7 @@ Mình làm sản phẩm thật cùng các agent lập trình AI và giữ cho m�
     <td align="center" valign="top" width="25%">
       <img src="assets/icons/ai-box-notes.svg" width="64" height="64" alt="AI box meeting notes icon"><br>
       <b>AI box meeting notes</b><br>
-      <sub>Ghi chú họp offline trên AI box MediaTek Genio 720: ghi âm, chuyển giọng nói và tóm tắt bằng LLM; riêng tư.</sub>
+      <sub>Ghi chú họp offline trên AI box MediaTek Genio 720: ghi âm, chuyển giọng nói và tóm tắt bằng LLM. Làm trong đợt thực tập tại H2Q Solution; riêng tư.</sub>
     </td>
     <td align="center" valign="top" width="25%">
       <img src="assets/icons/ban-hoa-qua-online.svg" width="64" height="64" alt="MetaFruit icon"><br>
