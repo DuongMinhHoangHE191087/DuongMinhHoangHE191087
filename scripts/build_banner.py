@@ -2,15 +2,18 @@
 
 GitHub serves README images through a proxy that cannot load web fonts, so every
 glyph is drawn as a path. The result looks identical on every OS, in both themes.
-Motion is plain CSS @keyframes inside the SVG (no script, no external files) and sits
+The right side holds the Codex-generated hero art (base64 data URI, soft radial mask,
+slow float, accent glow). Motion is plain CSS @keyframes inside the SVG (no script, no external files) and sits
 entirely inside @media (prefers-reduced-motion: no-preference): with reduced motion the
 banner is the static card. Effects: gradient sweep over the name, the role line typed
-with a blinking caret, floating accent shapes.
+with a blinking caret, floating hero art.
 
 Usage:  pip install fonttools uharfbuzz && python scripts/build_banner.py
 Edit TEXT below, run again, commit assets/banner-*.svg.
 """
 
+import base64
+import re
 from pathlib import Path
 from urllib.request import urlretrieve
 from xml.sax.saxutils import escape
@@ -42,7 +45,9 @@ THEMES = {
               "accent": "#047857", "dot": "#d0d7de"},
 }
 
-W, H = 1280, 320
+W, H = 1280, 360
+DY = 20  # text block offset: the taller card keeps the copy vertically centred
+HERO = 300  # hero art size in px
 
 
 class Face:
@@ -69,7 +74,7 @@ class Face:
             # Font units are y-up; SVG is y-down.
             self.glyphs[order[info.codepoint]].draw(TransformPen(pen, (scale, 0, 0, -scale, gx, gy)))
             cursor += pos.x_advance + tracking * self.upem
-        return pen.getCommands(), cursor * scale
+        return re.sub(r"-?\d+\.\d+", lambda m: f"{float(m.group()):.1f}".rstrip("0").rstrip("."), pen.getCommands()), cursor * scale
 
 
 def load_fonts() -> dict[str, Face]:
@@ -95,44 +100,35 @@ def dot_grid(color: str) -> str:
     return f'<g fill="{color}" mask="url(#fade)">{"".join(dots)}</g>'
 
 
-def floaters(color: str) -> str:
-    """Soft accent shapes on the right; they drift only when motion is allowed."""
-    return (
-        f'<g fill="none" stroke="{color}" stroke-width="3" stroke-linecap="round">'
-        '<g class="fl a"><circle cx="1120" cy="92" r="26" stroke-opacity="0.55"/></g>'
-        '<g class="fl b"><rect x="968" y="206" width="44" height="44" rx="11" stroke-opacity="0.4"/></g>'
-        '<g class="fl c"><path d="M1196 168 v28 M1182 182 h28" stroke-opacity="0.6"/></g>'
-        '</g>'
-        f'<g fill="{color}"><g class="fl d"><circle cx="1210" cy="262" r="7" fill-opacity="0.5"/></g>'
-        '<g class="fl e"><circle cx="880" cy="70" r="5" fill-opacity="0.45"/></g></g>'
-    )
+def hero_uri(theme_name: str) -> str:
+    """Codex-generated hero art (assets/art/hero-<theme>.webp) as a data URI."""
+    data = (ROOT / "assets" / "art" / f"hero-{theme_name}.webp").read_bytes()
+    return "data:image/webp;base64," + base64.b64encode(data).decode("ascii")
 
 
-def render(theme: dict[str, str], f: dict[str, Face]) -> str:
+def render(theme_name: str, theme: dict[str, str], f: dict[str, Face]) -> str:
     x = 72
-    name, name_w = f["bold"].path(TEXT["name"], x, 140, 68, tracking=-0.02)
-    role, role_w = f["medium"].path(TEXT["role"], x, 200, 30, tracking=-0.01)
-    meta, _ = f["medium"].path(TEXT["meta"], x, 268, 20)
+    name, name_w = f["bold"].path(TEXT["name"], x, 140 + DY, 68, tracking=-0.02)
+    role, role_w = f["medium"].path(TEXT["role"], x, 200 + DY, 30, tracking=-0.01)
+    meta, _ = f["medium"].path(TEXT["meta"], x, 268 + DY, 20)
     title = escape(f'{TEXT["name"]}. {TEXT["role"]}. {TEXT["meta"]}.', {'"': "&quot;"})
     accent = theme["accent"]
+    hx, hy = W - HERO - 80, (H - HERO) // 2
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{title}">
 <title>{title}</title>
 <style>
 .caret,.sweep{{opacity:0}}
 @media (prefers-reduced-motion: no-preference){{
-.fl{{animation:float 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}}
-.fl.b{{animation-duration:9s;animation-delay:-3s;animation-name:spin}}
-.fl.c{{animation-duration:8s;animation-delay:-2s}}
-.fl.d{{animation-duration:6s;animation-delay:-4s}}
-.fl.e{{animation-duration:10s;animation-delay:-5s}}
+.hero{{animation:float 6s ease-in-out infinite}}
+.glow{{animation:glow 6s ease-in-out infinite}}
 .sweep{{opacity:1;animation:sweep 5.5s ease-in-out 1.2s infinite}}
 .type{{transform-box:fill-box;transform-origin:left center;animation:type 1.6s steps(42,end) .4s backwards}}
 .caret{{opacity:1;animation:caretmove 1.6s steps(42,end) .4s both,blink 1s step-end 2s infinite}}
 .meta{{animation:rise .9s ease-out 1.8s backwards}}
 .bar{{transform-box:fill-box;transform-origin:left center;animation:grow .7s ease-out backwards}}
 }}
-@keyframes float{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-12px)}}}}
-@keyframes spin{{0%,100%{{transform:translateY(0) rotate(0)}}50%{{transform:translateY(-10px) rotate(25deg)}}}}
+@keyframes float{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-6px)}}}}
+@keyframes glow{{0%,100%{{opacity:.8}}50%{{opacity:1}}}}
 @keyframes sweep{{0%{{transform:translateX(-340px)}}45%,100%{{transform:translateX({name_w + 60:.0f}px)}}}}
 @keyframes type{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
 @keyframes caretmove{{from{{transform:translateX(0)}}to{{transform:translateX({role_w:.1f}px)}}}}
@@ -150,18 +146,30 @@ def render(theme: dict[str, str], f: dict[str, Face]) -> str:
 <stop offset="0.5" stop-color="{accent}" stop-opacity="1"/>
 <stop offset="1" stop-color="{accent}" stop-opacity="0"/>
 </linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="{accent}" stop-opacity="0.30"/>
+<stop offset="1" stop-color="{accent}" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="hm" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#fff"/>
+<stop offset="0.62" stop-color="#fff"/>
+<stop offset="1" stop-color="#000"/>
+</radialGradient>
+<mask id="heromask"><rect x="{hx}" y="{hy}" width="{HERO}" height="{HERO}" fill="url(#hm)"/></mask>
 <mask id="fade"><rect width="{W}" height="{H}" fill="url(#g)"/></mask>
 <mask id="nm"><path d="{name}" fill="#fff"/></mask>
 <clipPath id="card"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="16"/></clipPath>
-<clipPath id="rl"><rect class="type" x="{x - 4}" y="166" width="{role_w + 12:.1f}" height="44"/></clipPath>
+<clipPath id="rl"><rect class="type" x="{x - 4}" y="{166 + DY}" width="{role_w + 12:.1f}" height="44"/></clipPath>
 </defs>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="16" fill="{theme["bg"]}" stroke="{theme["border"]}" stroke-width="2"/>
-<g clip-path="url(#card)">{dot_grid(theme["dot"])}{floaters(accent)}</g>
-<rect class="bar" x="{x}" y="52" width="40" height="4" rx="2" fill="{accent}"/>
+<g clip-path="url(#card)">{dot_grid(theme["dot"])}
+<circle class="glow" cx="{hx + HERO // 2}" cy="{hy + HERO // 2}" r="{HERO * 0.62:.0f}" fill="url(#gl)"/>
+<g class="hero"><image href="{hero_uri(theme_name)}" x="{hx}" y="{hy}" width="{HERO}" height="{HERO}" mask="url(#heromask)"/></g></g>
+<rect class="bar" x="{x}" y="{52 + DY}" width="40" height="4" rx="2" fill="{accent}"/>
 <path d="{name}" fill="{theme["fg"]}"/>
-<g mask="url(#nm)"><rect class="sweep" x="{x - 40}" y="70" width="220" height="90" fill="url(#sw)"/></g>
+<g mask="url(#nm)"><rect class="sweep" x="{x - 40}" y="{70 + DY}" width="220" height="90" fill="url(#sw)"/></g>
 <g clip-path="url(#rl)"><path d="{role}" fill="{accent}"/></g>
-<rect class="caret" x="{x + 2}" y="174" width="3" height="32" rx="1.5" fill="{theme["fg"]}"/>
+<rect class="caret" x="{x + 2}" y="{174 + DY}" width="3" height="32" rx="1.5" fill="{theme["fg"]}"/>
 <path class="meta" d="{meta}" fill="{theme["muted"]}"/>
 </svg>
 """
@@ -172,7 +180,7 @@ def main() -> None:
     out = ROOT / "assets"
     out.mkdir(exist_ok=True)
     for name, theme in THEMES.items():
-        (out / f"banner-{name}.svg").write_text(render(theme, faces), encoding="utf-8")
+        (out / f"banner-{name}.svg").write_text(render(name, theme, faces), encoding="utf-8")
         print(f"wrote assets/banner-{name}.svg")
 
 
