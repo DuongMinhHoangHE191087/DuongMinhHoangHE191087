@@ -131,6 +131,13 @@ ICONS = {
         '<path d="M6 14 H58 V27 A5 5 0 0 0 58 37 V50 H6 V37 A5 5 0 0 0 6 27 Z"/>'
         '<path d="M40 14 V50" stroke-dasharray="3 4"/><path d="M15 26 H31"/><path d="M15 34 H27"/>',
     ),
+    "speaker-cleaner": (
+        "#0284C7",
+        "Speaker Cleaner: speaker cone, sound arcs and water drop",
+        '<path d="M5 28 H15 L29 16 V52 L15 40 H5 Z"/>'
+        '<path d="M37 34 C41 38 41 42 37 46"/><path d="M43 29 C50 37 50 43 43 51"/>'
+        '<path transform="translate(48 15) scale(0.95)" d="M0 -11 C-8 -2 -9 3 -9 6 A9 9 0 0 0 9 6 C9 3 8 -2 0 -11 Z" fill="#fff" stroke="none"/>',
+    ),
     "landingpageapp": (
         "#334155",
         "LandingPageApp: browser page with hero",
