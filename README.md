@@ -82,11 +82,11 @@
 
 | Name | What it is | Stack |
 | --- | --- | --- |
-| <img src="assets/icons/yokai.svg" width="32" height="32" alt="Yokai Cards: Dex + Arena icon"><br>**Yokai Cards: Dex + Arena** | Offline reference for 700+ Yokai, clash arena, team builder. | Kotlin Multiplatform |
-| <img src="assets/icons/inlove.svg" width="32" height="32" alt="InLove: Couple Days icon"><br>**InLove: Couple Days** | Day counter, milestone reminders, shared couple chalkboard. | Kotlin, Compose, Firebase |
-| <img src="assets/icons/posecam.svg" width="32" height="32" alt="PoseCam icon"><br>**PoseCam** | Pose guide on the camera, 48 templates, photobooth strips. | Kotlin Multiplatform, CameraX |
-| <img src="assets/icons/momcare.svg" width="32" height="32" alt="MomCare icon"><br>**MomCare** | Bilingual pregnancy diary: kick counter, contraction timer. | Android / iOS |
-| <img src="assets/icons/veraread.svg" width="32" height="32" alt="VeraRead icon"><br>**VeraRead** | EPUB reader: fixes Vietnamese diacritics, reads aloud. | Android / iOS |
+| <img src="assets/icons/yokai.svg" width="32" height="32" alt="Yokai Cards: Dex + Arena icon"><br>[**Yokai Cards: Dex + Arena**](https://landingpageapp-preview.duonghoang16102005.workers.dev/en/yokai) | Offline reference for 700+ Yokai, clash arena, team builder. | Kotlin Multiplatform |
+| <img src="assets/icons/inlove.svg" width="32" height="32" alt="InLove: Couple Days icon"><br>[**InLove: Couple Days**](https://landingpageapp-preview.duonghoang16102005.workers.dev/en/inlove) | Day counter, milestone reminders, shared couple chalkboard. | Kotlin, Compose, Firebase |
+| <img src="assets/icons/posecam.svg" width="32" height="32" alt="PoseCam icon"><br>[**PoseCam**](https://landingpageapp-preview.duonghoang16102005.workers.dev/en/posecam) | Pose guide on the camera, 48 templates, photobooth strips. | Kotlin Multiplatform, CameraX |
+| <img src="assets/icons/momcare.svg" width="32" height="32" alt="MomCare icon"><br>[**MomCare**](https://landingpageapp-preview.duonghoang16102005.workers.dev/en/momcare) | Bilingual pregnancy diary: kick counter, contraction timer. | Android / iOS |
+| <img src="assets/icons/veraread.svg" width="32" height="32" alt="VeraRead icon"><br>[**VeraRead**](https://landingpageapp-preview.duonghoang16102005.workers.dev/en/veraread) | EPUB reader: fixes Vietnamese diacritics, reads aloud. | Android / iOS |
 
 <sub>Android and iOS code; store links are pending. <a href="https://landingpageapp-preview.duonghoang16102005.workers.dev">Portfolio</a></sub>
 

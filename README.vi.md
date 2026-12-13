@@ -82,11 +82,11 @@
 
 | Tên | Là gì | Công nghệ |
 | --- | --- | --- |
-| <img src="assets/icons/yokai.svg" width="32" height="32" alt="Yokai Cards: Dex + Arena icon"><br>**Yokai Cards: Dex + Arena** | Tra cứu offline hơn 700 Yokai, đấu trường, dựng đội hình. | Kotlin Multiplatform |
-| <img src="assets/icons/inlove.svg" width="32" height="32" alt="InLove: Couple Days icon"><br>**InLove: Couple Days** | Đếm ngày yêu, nhắc cột mốc, bảng chung của cặp đôi. | Kotlin, Compose, Firebase |
-| <img src="assets/icons/posecam.svg" width="32" height="32" alt="PoseCam icon"><br>**PoseCam** | Khung dáng mờ trên camera, 48 mẫu, photobooth. | Kotlin Multiplatform, CameraX |
-| <img src="assets/icons/momcare.svg" width="32" height="32" alt="MomCare icon"><br>**MomCare** | Nhật ký thai kỳ song ngữ: đếm cử động thai, đo cơn gò. | Android / iOS |
-| <img src="assets/icons/veraread.svg" width="32" height="32" alt="VeraRead icon"><br>**VeraRead** | Đọc EPUB: sửa dấu tiếng Việt, đọc thành tiếng. | Android / iOS |
+| <img src="assets/icons/yokai.svg" width="32" height="32" alt="Yokai Cards: Dex + Arena icon"><br>[**Yokai Cards: Dex + Arena**](https://landingpageapp-preview.duonghoang16102005.workers.dev/yokai) | Tra cứu offline hơn 700 Yokai, đấu trường, dựng đội hình. | Kotlin Multiplatform |
+| <img src="assets/icons/inlove.svg" width="32" height="32" alt="InLove: Couple Days icon"><br>[**InLove: Couple Days**](https://landingpageapp-preview.duonghoang16102005.workers.dev/inlove) | Đếm ngày yêu, nhắc cột mốc, bảng chung của cặp đôi. | Kotlin, Compose, Firebase |
+| <img src="assets/icons/posecam.svg" width="32" height="32" alt="PoseCam icon"><br>[**PoseCam**](https://landingpageapp-preview.duonghoang16102005.workers.dev/posecam) | Khung dáng mờ trên camera, 48 mẫu, photobooth. | Kotlin Multiplatform, CameraX |
+| <img src="assets/icons/momcare.svg" width="32" height="32" alt="MomCare icon"><br>[**MomCare**](https://landingpageapp-preview.duonghoang16102005.workers.dev/momcare) | Nhật ký thai kỳ song ngữ: đếm cử động thai, đo cơn gò. | Android / iOS |
+| <img src="assets/icons/veraread.svg" width="32" height="32" alt="VeraRead icon"><br>[**VeraRead**](https://landingpageapp-preview.duonghoang16102005.workers.dev/veraread) | Đọc EPUB: sửa dấu tiếng Việt, đọc thành tiếng. | Android / iOS |
 
 <sub>Mã Android và iOS; link cửa hàng đang chờ. <a href="https://landingpageapp-preview.duonghoang16102005.workers.dev">Portfolio</a></sub>
 
