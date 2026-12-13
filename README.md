@@ -47,6 +47,18 @@
 
 <sub>Test counts: LandingPageApp full CI, all green on 2026-12-12 (1,800 unit; 324 end-to-end = 210 paths + 114 subdomains).</sub>
 
+## Experience
+
+**H2Q Solution** · Intern, API and UI development · Sep 2026 - Dec 2026 (21/09/2026 - 11/12/2026)
+
+- Worked on the API and UI parts of the team's software and on building its project framework.
+- Team projects (team scope, not personal figures): a Flutter client for ThingsBoard PE with real-time WebSocket telemetry; BocBang, a Spring Boot speech-to-text backend with C++ JNI libraries on a MediaTek G520 board; fix batches for an Android sensor DataLogger.
+- Built the Android app of an offline meeting-notes AI box (MediaTek Genio 720); a teammate owned the native NPU engine.
+
+## Education
+
+**FPT University** · Bachelor of Software Engineering · final year, expected September 2027
+
 ## Featured
 
 <table>
@@ -84,7 +96,7 @@
 | :-: | --- | --- | --- |
 | <img src="assets/icons/hoi-net.svg" width="40" height="40" alt="Hồi Nét icon"> | [**Hồi Nét**](https://github.com/DuongMinhHoangHE191087/hoi_net) | Restores, sharpens and colorizes old photos with Gemini. | Next.js 16, Supabase, Gemini API |
 | <img src="assets/icons/ban-hoa-qua-online.svg" width="40" height="40" alt="MetaFruit icon"> | [**MetaFruit**](https://github.com/DuongMinhHoangHE191087/Ban_Hoa_Qua_Online) | Multi-vendor fruit marketplace, idempotent VietQR webhook. | Java, Jakarta EE, SQL Server |
-| <img src="assets/icons/selling-ticket.svg" width="40" height="40" alt="Ticketbox icon"> | [**Ticketbox**](https://github.com/dghoang/PRJ301_GROUP7_SELLING_TICKET) | Event ticketing with HMAC-signed QR tickets, SePay payments. | Java, Servlet / JSP, SQL Server |
+| <img src="assets/icons/selling-ticket.svg" width="40" height="40" alt="Ticketbox icon"> | [**Ticketbox**](https://github.com/DuongMinhHoangHE191087/SELLING_TICKET) | Event ticketing with HMAC-signed QR tickets, SePay payments. | Java, Servlet / JSP, SQL Server |
 | <img src="assets/icons/thingsboard-mobile.svg" width="40" height="40" alt="ThingsBoard mobile (private) icon"> | **ThingsBoard mobile (private)** | Flutter client for ThingsBoard PE with live telemetry. H2Q team project. | Flutter, WebSocket |
 | <img src="assets/icons/bocbang-backend.svg" width="40" height="40" alt="BocBang backend icon"> | [**BocBang backend**](https://github.com/DuongMinhHoangHE191087/BocBang_Backend) | Spring Boot speech-to-text service for an ARM board. H2Q team project. | Spring Boot, C++ JNI |
 | <img src="assets/icons/ai-box-notes.svg" width="40" height="40" alt="AI box meeting notes (private) icon"> | **AI box meeting notes (private)** | Offline notes on a MediaTek Genio 720: I built the Android app; a teammate the NPU engine. | Android, Room, JNI |

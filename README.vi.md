@@ -47,6 +47,18 @@
 
 <sub>Số test: CI đầy đủ của LandingPageApp, toàn bộ đạt ngày 12/12/2026 (1.800 test đơn vị; 324 end-to-end = 210 paths + 114 subdomains).</sub>
 
+## Kinh nghiệm
+
+**H2Q Solution** · Thực tập sinh, phát triển API và giao diện · 09/2026 - 12/2026 (21/09/2026 - 11/12/2026)
+
+- Làm phần API và giao diện của phần mềm trong nhóm và dựng khung dự án.
+- Dự án nhóm (phạm vi nhóm, không phải số liệu cá nhân): client Flutter cho ThingsBoard PE với telemetry WebSocket thời gian thực; BocBang, backend speech-to-text Spring Boot với thư viện C++ JNI trên board MediaTek G520; các đợt sửa lỗi cho một DataLogger cảm biến Android.
+- Xây dựng app Android của AI box ghi chú họp offline (MediaTek Genio 720); một đồng đội phụ trách engine NPU native.
+
+## Học vấn
+
+**Đại học FPT** · Cử nhân Kỹ thuật phần mềm · năm cuối, dự kiến tốt nghiệp tháng 9/2027
+
 ## Nổi bật
 
 <table>
@@ -84,7 +96,7 @@
 | :-: | --- | --- | --- |
 | <img src="assets/icons/hoi-net.svg" width="40" height="40" alt="Hồi Nét icon"> | [**Hồi Nét**](https://github.com/DuongMinhHoangHE191087/hoi_net) | Phục chế, làm nét và tô màu ảnh cũ bằng Gemini. | Next.js 16, Supabase, Gemini API |
 | <img src="assets/icons/ban-hoa-qua-online.svg" width="40" height="40" alt="MetaFruit icon"> | [**MetaFruit**](https://github.com/DuongMinhHoangHE191087/Ban_Hoa_Qua_Online) | Chợ trái cây nhiều gian hàng, webhook VietQR idempotent. | Java, Jakarta EE, SQL Server |
-| <img src="assets/icons/selling-ticket.svg" width="40" height="40" alt="Ticketbox icon"> | [**Ticketbox**](https://github.com/dghoang/PRJ301_GROUP7_SELLING_TICKET) | Bán vé sự kiện, vé QR ký HMAC, thanh toán SePay. | Java, Servlet / JSP, SQL Server |
+| <img src="assets/icons/selling-ticket.svg" width="40" height="40" alt="Ticketbox icon"> | [**Ticketbox**](https://github.com/DuongMinhHoangHE191087/SELLING_TICKET) | Bán vé sự kiện, vé QR ký HMAC, thanh toán SePay. | Java, Servlet / JSP, SQL Server |
 | <img src="assets/icons/thingsboard-mobile.svg" width="40" height="40" alt="ThingsBoard mobile (riêng tư) icon"> | **ThingsBoard mobile (riêng tư)** | Client Flutter cho ThingsBoard PE, telemetry trực tiếp. Dự án nhóm tại H2Q. | Flutter, WebSocket |
 | <img src="assets/icons/bocbang-backend.svg" width="40" height="40" alt="BocBang backend icon"> | [**BocBang backend**](https://github.com/DuongMinhHoangHE191087/BocBang_Backend) | Dịch vụ speech-to-text Spring Boot cho board ARM. Dự án nhóm tại H2Q. | Spring Boot, C++ JNI |
 | <img src="assets/icons/ai-box-notes.svg" width="40" height="40" alt="AI box ghi chú họp (riêng tư) icon"> | **AI box ghi chú họp (riêng tư)** | Ghi chú offline trên MediaTek Genio 720: mình làm app Android; đồng đội làm engine NPU. | Android, Room, JNI |
