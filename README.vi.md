@@ -47,6 +47,31 @@
 
 <sub>Số test: CI đầy đủ của LandingPageApp, toàn bộ đạt ngày 12/12/2026 (1.800 test đơn vị; 324 end-to-end = 210 paths + 114 subdomains).</sub>
 
+## Ứng dụng của mình
+
+<a href="https://landingpageapp-preview.duonghoang16102005.workers.dev"><img src="assets/showcase.webp" width="100%" alt="Ứng dụng của mình: ảnh chụp thật của PoseCam, InLove, Yokai Cards, MomCare và VeraRead trong khung iPhone"></a>
+
+<sub>Ảnh chụp thật từ các app của mình, quay trên máy ảo. <a href="https://landingpageapp-preview.duonghoang16102005.workers.dev">Mở portfolio</a></sub>
+
+## Nổi bật
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/covers/speaker-cleaner.webp" width="100%" alt="Minh họa: chiếc loa đất sét đẩy những giọt nước ra ngoài"><br>
+      <b>Speaker Cleaner: Water Eject</b><br>
+      <sub>App Android giúp đẩy nước và bụi ra khỏi loa điện thoại bằng sóng âm và rung: Auto Clean, Manual Clean, Sound Test và Volume Booster.</sub><br><br>
+      <a href="https://play.google.com/store/apps/details?id=com.speaker.cleaner.water.ejectapp"><img src="https://img.shields.io/badge/T%E1%BA%A3i_tr%C3%AAn_Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Tải trên Google Play"></a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/covers/landingpageapp.webp" width="100%" alt="Ảnh chụp màn hình trang portfolio đang chạy"><br>
+      <b>LandingPageApp</b><br>
+      <sub>Framework landing page và portfolio: một app Next.js 16 trên Cloudflare Workers (gói miễn phí), năm app song ngữ Việt và Anh, analytics không cookie. Repo riêng tư.</sub><br><br>
+      <a href="https://landingpageapp-preview.duonghoang16102005.workers.dev"><img src="https://img.shields.io/badge/M%E1%BB%9F_portfolio-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Mở portfolio"></a>
+    </td>
+  </tr>
+</table>
+
 ## Kinh nghiệm
 
 **H2Q Solution** · Thực tập sinh, phát triển API và giao diện · 09/2026 - 12/2026 (21/09/2026 - 11/12/2026)
@@ -58,25 +83,6 @@
 ## Học vấn
 
 **Đại học FPT** · Cử nhân Kỹ thuật phần mềm · năm cuối, dự kiến tốt nghiệp tháng 9/2027
-
-## Nổi bật
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <img src="assets/icons/speaker-cleaner.svg" width="64" height="64" alt="Speaker Cleaner: Water Eject icon"><br>
-      <b>Speaker Cleaner: Water Eject</b><br>
-      <sub>App Android giúp đẩy nước và bụi ra khỏi loa điện thoại bằng sóng âm và rung: Auto Clean, Manual Clean, Sound Test và Volume Booster.</sub><br><br>
-      <a href="https://play.google.com/store/apps/details?id=com.speaker.cleaner.water.ejectapp"><img src="https://img.shields.io/badge/T%E1%BA%A3i_tr%C3%AAn_Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Tải trên Google Play"></a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <img src="assets/icons/landingpageapp.svg" width="64" height="64" alt="LandingPageApp icon"><br>
-      <b>LandingPageApp</b><br>
-      <sub>Framework landing page và portfolio: một app Next.js 16 trên Cloudflare Workers (gói miễn phí), năm app song ngữ Việt và Anh, analytics không cookie. Repo riêng tư.</sub><br><br>
-      <a href="https://landingpageapp-preview.duonghoang16102005.workers.dev"><img src="https://img.shields.io/badge/M%E1%BB%9F_portfolio-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Mở portfolio"></a>
-    </td>
-  </tr>
-</table>
 
 ## Ứng dụng
 
@@ -103,6 +109,11 @@
 | <img src="assets/icons/android-datalogger.svg" width="32" height="32" alt="Android DataLogger (riêng tư) icon"><br>**Android DataLogger (riêng tư)** | Logger cảm biến cũ: ghi 56 lỗi, sửa trong 10 đợt kèm test. | Java, Android NDK |
 
 ## Cách mình làm việc với AI
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-vi-dark.svg">
+  <img src="assets/workflow-vi-light.svg" width="100%" alt="Quy trình: spec, Codex rà soát kế hoạch, test trước, subagent, Codex rà soát diff, kiểm chứng rồi phát hành">
+</picture>
 
 1. **Spec.** Viết mục đích, mục tiêu, ngoài phạm vi và ràng buộc trước.
 2. **Codex rà soát kế hoạch.** Chỉ đọc, có bằng chứng từ mã nguồn.

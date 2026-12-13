@@ -47,6 +47,31 @@
 
 <sub>Test counts: LandingPageApp full CI, all green on 2026-12-12 (1,800 unit; 324 end-to-end = 210 paths + 114 subdomains).</sub>
 
+## Showcase
+
+<a href="https://landingpageapp-preview.duonghoang16102005.workers.dev"><img src="assets/showcase.webp" width="100%" alt="Showcase: real screenshots of PoseCam, InLove, Yokai Cards, MomCare and VeraRead in iPhone frames"></a>
+
+<sub>Real screenshots from my apps, captured on the emulator. <a href="https://landingpageapp-preview.duonghoang16102005.workers.dev">Open the portfolio</a></sub>
+
+## Featured
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/covers/speaker-cleaner.webp" width="100%" alt="Illustration: a clay speaker pushing out water droplets"><br>
+      <b>Speaker Cleaner: Water Eject</b><br>
+      <sub>Android app that helps remove water and dust from the phone speaker with sound waves and vibration: Auto Clean, Manual Clean, Sound Test and Volume Booster.</sub><br><br>
+      <a href="https://play.google.com/store/apps/details?id=com.speaker.cleaner.water.ejectapp"><img src="https://img.shields.io/badge/Get_it_on_Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/covers/landingpageapp.webp" width="100%" alt="Screenshot of the live portfolio hub"><br>
+      <b>LandingPageApp</b><br>
+      <sub>Landing framework and portfolio: one Next.js 16 app on Cloudflare Workers (free tier), five apps in Vietnamese and English, cookie-less analytics. Private repo.</sub><br><br>
+      <a href="https://landingpageapp-preview.duonghoang16102005.workers.dev"><img src="https://img.shields.io/badge/Open_the_portfolio-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Open the portfolio"></a>
+    </td>
+  </tr>
+</table>
+
 ## Experience
 
 **H2Q Solution** · Intern, API and UI development · Sep 2026 - Dec 2026 (21/09/2026 - 11/12/2026)
@@ -58,25 +83,6 @@
 ## Education
 
 **FPT University** · Bachelor of Software Engineering · final year, expected September 2027
-
-## Featured
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <img src="assets/icons/speaker-cleaner.svg" width="64" height="64" alt="Speaker Cleaner: Water Eject icon"><br>
-      <b>Speaker Cleaner: Water Eject</b><br>
-      <sub>Android app that helps remove water and dust from the phone speaker with sound waves and vibration: Auto Clean, Manual Clean, Sound Test and Volume Booster.</sub><br><br>
-      <a href="https://play.google.com/store/apps/details?id=com.speaker.cleaner.water.ejectapp"><img src="https://img.shields.io/badge/Get_it_on_Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <img src="assets/icons/landingpageapp.svg" width="64" height="64" alt="LandingPageApp icon"><br>
-      <b>LandingPageApp</b><br>
-      <sub>Landing framework and portfolio: one Next.js 16 app on Cloudflare Workers (free tier), five apps in Vietnamese and English, cookie-less analytics. Private repo.</sub><br><br>
-      <a href="https://landingpageapp-preview.duonghoang16102005.workers.dev"><img src="https://img.shields.io/badge/Open_the_portfolio-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Open the portfolio"></a>
-    </td>
-  </tr>
-</table>
 
 ## Apps
 
@@ -103,6 +109,11 @@
 | <img src="assets/icons/android-datalogger.svg" width="32" height="32" alt="Android DataLogger (private) icon"><br>**Android DataLogger (private)** | Legacy sensor logger: 56 bugs logged, fixed in 10 batches with tests. | Java, Android NDK |
 
 ## How I build with AI
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
+  <img src="assets/workflow-light.svg" width="100%" alt="Pipeline: spec, Codex plan review, tests first, subagents, Codex diff review, verify and ship">
+</picture>
 
 1. **Spec.** Purpose, goals, non-goals and constraints written down first.
 2. **Codex plan review.** A read-only review of the plan, with evidence from the code.
