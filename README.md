@@ -80,27 +80,27 @@
 
 ## Apps
 
-| &nbsp; | Name | What it is | Stack |
-| :-: | --- | --- | --- |
-| <img src="assets/icons/yokai.svg" width="40" height="40" alt="Yokai Cards: Dex + Arena icon"> | **Yokai Cards: Dex + Arena** | Offline reference for 700+ Yokai, clash arena, team builder. | Kotlin Multiplatform |
-| <img src="assets/icons/inlove.svg" width="40" height="40" alt="InLove: Couple Days icon"> | **InLove: Couple Days** | Day counter, milestone reminders, shared couple chalkboard. | Kotlin, Compose, Firebase |
-| <img src="assets/icons/posecam.svg" width="40" height="40" alt="PoseCam icon"> | **PoseCam** | Pose guide on the camera, 48 templates, photobooth strips. | Kotlin Multiplatform, CameraX |
-| <img src="assets/icons/momcare.svg" width="40" height="40" alt="MomCare icon"> | **MomCare** | Bilingual pregnancy diary: kick counter, contraction timer. | Android / iOS |
-| <img src="assets/icons/veraread.svg" width="40" height="40" alt="VeraRead icon"> | **VeraRead** | EPUB reader: fixes Vietnamese diacritics, reads aloud. | Android / iOS |
+| Name | What it is | Stack |
+| --- | --- | --- |
+| <img src="assets/icons/yokai.svg" width="32" height="32" alt="Yokai Cards: Dex + Arena icon"><br>**Yokai Cards: Dex + Arena** | Offline reference for 700+ Yokai, clash arena, team builder. | Kotlin Multiplatform |
+| <img src="assets/icons/inlove.svg" width="32" height="32" alt="InLove: Couple Days icon"><br>**InLove: Couple Days** | Day counter, milestone reminders, shared couple chalkboard. | Kotlin, Compose, Firebase |
+| <img src="assets/icons/posecam.svg" width="32" height="32" alt="PoseCam icon"><br>**PoseCam** | Pose guide on the camera, 48 templates, photobooth strips. | Kotlin Multiplatform, CameraX |
+| <img src="assets/icons/momcare.svg" width="32" height="32" alt="MomCare icon"><br>**MomCare** | Bilingual pregnancy diary: kick counter, contraction timer. | Android / iOS |
+| <img src="assets/icons/veraread.svg" width="32" height="32" alt="VeraRead icon"><br>**VeraRead** | EPUB reader: fixes Vietnamese diacritics, reads aloud. | Android / iOS |
 
 <sub>Android and iOS code; store links are pending. <a href="https://landingpageapp-preview.duonghoang16102005.workers.dev">Portfolio</a></sub>
 
 ## Projects
 
-| &nbsp; | Name | What it is | Stack |
-| :-: | --- | --- | --- |
-| <img src="assets/icons/hoi-net.svg" width="40" height="40" alt="Hồi Nét icon"> | [**Hồi Nét**](https://github.com/DuongMinhHoangHE191087/hoi_net) | Restores, sharpens and colorizes old photos with Gemini. | Next.js 16, Supabase, Gemini API |
-| <img src="assets/icons/ban-hoa-qua-online.svg" width="40" height="40" alt="MetaFruit icon"> | [**MetaFruit**](https://github.com/DuongMinhHoangHE191087/Ban_Hoa_Qua_Online) | Multi-vendor fruit marketplace, idempotent VietQR webhook. | Java, Jakarta EE, SQL Server |
-| <img src="assets/icons/selling-ticket.svg" width="40" height="40" alt="Ticketbox icon"> | [**Ticketbox**](https://github.com/DuongMinhHoangHE191087/SELLING_TICKET) | Event ticketing with HMAC-signed QR tickets, SePay payments. | Java, Servlet / JSP, SQL Server |
-| <img src="assets/icons/thingsboard-mobile.svg" width="40" height="40" alt="ThingsBoard mobile (private) icon"> | **ThingsBoard mobile (private)** | Flutter client for ThingsBoard PE with live telemetry. H2Q team project. | Flutter, WebSocket |
-| <img src="assets/icons/bocbang-backend.svg" width="40" height="40" alt="BocBang backend icon"> | [**BocBang backend**](https://github.com/DuongMinhHoangHE191087/BocBang_Backend) | Spring Boot speech-to-text service for an ARM board. H2Q team project. | Spring Boot, C++ JNI |
-| <img src="assets/icons/ai-box-notes.svg" width="40" height="40" alt="AI box meeting notes (private) icon"> | **AI box meeting notes (private)** | Offline notes on a MediaTek Genio 720: I built the Android app; a teammate the NPU engine. | Android, Room, JNI |
-| <img src="assets/icons/android-datalogger.svg" width="40" height="40" alt="Android DataLogger (private) icon"> | **Android DataLogger (private)** | Legacy sensor logger: 56 bugs logged, fixed in 10 batches with tests. | Java, Android NDK |
+| Name | What it is | Stack |
+| --- | --- | --- |
+| <img src="assets/icons/hoi-net.svg" width="32" height="32" alt="Hồi Nét icon"><br>[**Hồi Nét**](https://github.com/DuongMinhHoangHE191087/hoi_net) | Restores, sharpens and colorizes old photos with Gemini. | Next.js 16, Supabase, Gemini API |
+| <img src="assets/icons/ban-hoa-qua-online.svg" width="32" height="32" alt="MetaFruit icon"><br>[**MetaFruit**](https://github.com/DuongMinhHoangHE191087/Ban_Hoa_Qua_Online) | Multi-vendor fruit marketplace, idempotent VietQR webhook. | Java, Jakarta EE, SQL Server |
+| <img src="assets/icons/selling-ticket.svg" width="32" height="32" alt="Ticketbox icon"><br>[**Ticketbox**](https://github.com/DuongMinhHoangHE191087/SELLING_TICKET) | Event ticketing with HMAC-signed QR tickets, SePay payments. | Java, Servlet / JSP, SQL Server |
+| <img src="assets/icons/thingsboard-mobile.svg" width="32" height="32" alt="ThingsBoard mobile (private) icon"><br>**ThingsBoard mobile (private)** | Flutter client for ThingsBoard PE with live telemetry. H2Q team project. | Flutter, WebSocket |
+| <img src="assets/icons/bocbang-backend.svg" width="32" height="32" alt="BocBang backend icon"><br>[**BocBang backend**](https://github.com/DuongMinhHoangHE191087/BocBang_Backend) | Spring Boot speech-to-text service for an ARM board. H2Q team project. | Spring Boot, C++ JNI |
+| <img src="assets/icons/ai-box-notes.svg" width="32" height="32" alt="AI box meeting notes (private) icon"><br>**AI box meeting notes (private)** | Offline notes on a MediaTek Genio 720: I built the Android app; a teammate the NPU engine. | Android, Room, JNI |
+| <img src="assets/icons/android-datalogger.svg" width="32" height="32" alt="Android DataLogger (private) icon"><br>**Android DataLogger (private)** | Legacy sensor logger: 56 bugs logged, fixed in 10 batches with tests. | Java, Android NDK |
 
 ## How I build with AI
 

@@ -80,27 +80,27 @@
 
 ## Ứng dụng
 
-| &nbsp; | Tên | Là gì | Công nghệ |
-| :-: | --- | --- | --- |
-| <img src="assets/icons/yokai.svg" width="40" height="40" alt="Yokai Cards: Dex + Arena icon"> | **Yokai Cards: Dex + Arena** | Tra cứu offline hơn 700 Yokai, đấu trường, dựng đội hình. | Kotlin Multiplatform |
-| <img src="assets/icons/inlove.svg" width="40" height="40" alt="InLove: Couple Days icon"> | **InLove: Couple Days** | Đếm ngày yêu, nhắc cột mốc, bảng chung của cặp đôi. | Kotlin, Compose, Firebase |
-| <img src="assets/icons/posecam.svg" width="40" height="40" alt="PoseCam icon"> | **PoseCam** | Khung dáng mờ trên camera, 48 mẫu, photobooth. | Kotlin Multiplatform, CameraX |
-| <img src="assets/icons/momcare.svg" width="40" height="40" alt="MomCare icon"> | **MomCare** | Nhật ký thai kỳ song ngữ: đếm cử động thai, đo cơn gò. | Android / iOS |
-| <img src="assets/icons/veraread.svg" width="40" height="40" alt="VeraRead icon"> | **VeraRead** | Đọc EPUB: sửa dấu tiếng Việt, đọc thành tiếng. | Android / iOS |
+| Tên | Là gì | Công nghệ |
+| --- | --- | --- |
+| <img src="assets/icons/yokai.svg" width="32" height="32" alt="Yokai Cards: Dex + Arena icon"><br>**Yokai Cards: Dex + Arena** | Tra cứu offline hơn 700 Yokai, đấu trường, dựng đội hình. | Kotlin Multiplatform |
+| <img src="assets/icons/inlove.svg" width="32" height="32" alt="InLove: Couple Days icon"><br>**InLove: Couple Days** | Đếm ngày yêu, nhắc cột mốc, bảng chung của cặp đôi. | Kotlin, Compose, Firebase |
+| <img src="assets/icons/posecam.svg" width="32" height="32" alt="PoseCam icon"><br>**PoseCam** | Khung dáng mờ trên camera, 48 mẫu, photobooth. | Kotlin Multiplatform, CameraX |
+| <img src="assets/icons/momcare.svg" width="32" height="32" alt="MomCare icon"><br>**MomCare** | Nhật ký thai kỳ song ngữ: đếm cử động thai, đo cơn gò. | Android / iOS |
+| <img src="assets/icons/veraread.svg" width="32" height="32" alt="VeraRead icon"><br>**VeraRead** | Đọc EPUB: sửa dấu tiếng Việt, đọc thành tiếng. | Android / iOS |
 
 <sub>Mã Android và iOS; link cửa hàng đang chờ. <a href="https://landingpageapp-preview.duonghoang16102005.workers.dev">Portfolio</a></sub>
 
 ## Dự án
 
-| &nbsp; | Tên | Là gì | Công nghệ |
-| :-: | --- | --- | --- |
-| <img src="assets/icons/hoi-net.svg" width="40" height="40" alt="Hồi Nét icon"> | [**Hồi Nét**](https://github.com/DuongMinhHoangHE191087/hoi_net) | Phục chế, làm nét và tô màu ảnh cũ bằng Gemini. | Next.js 16, Supabase, Gemini API |
-| <img src="assets/icons/ban-hoa-qua-online.svg" width="40" height="40" alt="MetaFruit icon"> | [**MetaFruit**](https://github.com/DuongMinhHoangHE191087/Ban_Hoa_Qua_Online) | Chợ trái cây nhiều gian hàng, webhook VietQR idempotent. | Java, Jakarta EE, SQL Server |
-| <img src="assets/icons/selling-ticket.svg" width="40" height="40" alt="Ticketbox icon"> | [**Ticketbox**](https://github.com/DuongMinhHoangHE191087/SELLING_TICKET) | Bán vé sự kiện, vé QR ký HMAC, thanh toán SePay. | Java, Servlet / JSP, SQL Server |
-| <img src="assets/icons/thingsboard-mobile.svg" width="40" height="40" alt="ThingsBoard mobile (riêng tư) icon"> | **ThingsBoard mobile (riêng tư)** | Client Flutter cho ThingsBoard PE, telemetry trực tiếp. Dự án nhóm tại H2Q. | Flutter, WebSocket |
-| <img src="assets/icons/bocbang-backend.svg" width="40" height="40" alt="BocBang backend icon"> | [**BocBang backend**](https://github.com/DuongMinhHoangHE191087/BocBang_Backend) | Dịch vụ speech-to-text Spring Boot cho board ARM. Dự án nhóm tại H2Q. | Spring Boot, C++ JNI |
-| <img src="assets/icons/ai-box-notes.svg" width="40" height="40" alt="AI box ghi chú họp (riêng tư) icon"> | **AI box ghi chú họp (riêng tư)** | Ghi chú offline trên MediaTek Genio 720: mình làm app Android; đồng đội làm engine NPU. | Android, Room, JNI |
-| <img src="assets/icons/android-datalogger.svg" width="40" height="40" alt="Android DataLogger (riêng tư) icon"> | **Android DataLogger (riêng tư)** | Logger cảm biến cũ: ghi 56 lỗi, sửa trong 10 đợt kèm test. | Java, Android NDK |
+| Tên | Là gì | Công nghệ |
+| --- | --- | --- |
+| <img src="assets/icons/hoi-net.svg" width="32" height="32" alt="Hồi Nét icon"><br>[**Hồi Nét**](https://github.com/DuongMinhHoangHE191087/hoi_net) | Phục chế, làm nét và tô màu ảnh cũ bằng Gemini. | Next.js 16, Supabase, Gemini API |
+| <img src="assets/icons/ban-hoa-qua-online.svg" width="32" height="32" alt="MetaFruit icon"><br>[**MetaFruit**](https://github.com/DuongMinhHoangHE191087/Ban_Hoa_Qua_Online) | Chợ trái cây nhiều gian hàng, webhook VietQR idempotent. | Java, Jakarta EE, SQL Server |
+| <img src="assets/icons/selling-ticket.svg" width="32" height="32" alt="Ticketbox icon"><br>[**Ticketbox**](https://github.com/DuongMinhHoangHE191087/SELLING_TICKET) | Bán vé sự kiện, vé QR ký HMAC, thanh toán SePay. | Java, Servlet / JSP, SQL Server |
+| <img src="assets/icons/thingsboard-mobile.svg" width="32" height="32" alt="ThingsBoard mobile (riêng tư) icon"><br>**ThingsBoard mobile (riêng tư)** | Client Flutter cho ThingsBoard PE, telemetry trực tiếp. Dự án nhóm tại H2Q. | Flutter, WebSocket |
+| <img src="assets/icons/bocbang-backend.svg" width="32" height="32" alt="BocBang backend icon"><br>[**BocBang backend**](https://github.com/DuongMinhHoangHE191087/BocBang_Backend) | Dịch vụ speech-to-text Spring Boot cho board ARM. Dự án nhóm tại H2Q. | Spring Boot, C++ JNI |
+| <img src="assets/icons/ai-box-notes.svg" width="32" height="32" alt="AI box ghi chú họp (riêng tư) icon"><br>**AI box ghi chú họp (riêng tư)** | Ghi chú offline trên MediaTek Genio 720: mình làm app Android; đồng đội làm engine NPU. | Android, Room, JNI |
+| <img src="assets/icons/android-datalogger.svg" width="32" height="32" alt="Android DataLogger (riêng tư) icon"><br>**Android DataLogger (riêng tư)** | Logger cảm biến cũ: ghi 56 lỗi, sửa trong 10 đợt kèm test. | Java, Android NDK |
 
 ## Cách mình làm việc với AI
 
